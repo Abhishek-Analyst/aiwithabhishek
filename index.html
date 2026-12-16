@@ -894,8 +894,10 @@ if(window.THREE){
   const m=new T3.ShaderMaterial({uniforms:{uT:U.uT,uA:U.uA,uB:U.uB,uS:{value:rnd(.05,.14)*(i%2?1:-1)},uO:{value:rnd(0,1)},uF:{value:rnd(3,7)}},transparent:true,depthWrite:false,blending:ADD,
    vertexShader:`varying vec2 vU;void main(){vU=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
    fragmentShader:`uniform float uT;uniform float uS;uniform float uO;uniform float uF;uniform vec3 uA;uniform vec3 uB;varying vec2 vU;
-   void main(){float k=fract(vU.x*uF-uT*uS*uF+uO);if(uS<0.)k=1.-k;float h=pow(k,16.);float f=smoothstep(0.,.12,vU.x)*smoothstep(1.,.88,vU.x);
-   gl_FragColor=vec4(mix(uA,uB,h)+h*.5,(.04+h*.6)*f);}`});
+   void main(){float px=vU.x*140.-uT*uS*60.;float c=floor(px);float r=fract(sin(c*91.7+uO*413.)*43758.5453);float lx=fract(px)-.5;
+   float tw=pow(max(0.,sin(uT*(.5+r*1.1)+r*60.)),14.)*step(.55,r);float h=exp(-lx*lx*30.)*tw;
+   float sh=pow(.5+.5*sin(vU.x*18.85-uT*uS*12.+uO*6.283),3.);float f=smoothstep(0.,.12,vU.x)*smoothstep(1.,.88,vU.x);
+   gl_FragColor=vec4(mix(uA,uB,min(h,1.))+h*.35,(.03+sh*.08+h*.5)*f);}`});
   const mesh=new T3.Mesh(new T3.TubeGeometry(new T3.CatmullRomCurve3(pts),260,rnd(.018,.04),6),m);scene.add(mesh);strips.push(mesh)}
 
  // ---- drifting token bands ----

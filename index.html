@@ -162,7 +162,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:rgba(255,255,255,.06
     <p class="role"><span id="role">Data Scientist</span><span class="caret"></span></p>
     <div class="btns">
       <a class="btn c1" href="#work">Explore my work</a>
-      <a class="btn ghost c2" id="cvDl" href="https://drive.google.com/file/d/1XqyFwmeq12AOyYxYIM56tHedoU0rm9SR/view?usp=sharing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg>View resume</a>
+      <a class="btn ghost c2" id="cvDl" href="https://drive.google.com/file/d/1Q-WtR8dItwm0E0aqhJE5-S4P2yi_ZfrQ/view?usp=sharing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg>View resume</a>
       <a class="btn ghost c3" href="#contact"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/></svg>Get in touch</a>
     </div>
     <a class="scue" id="scue" href="#impact" aria-label="Scroll down"><span class="ms"></span><span class="ch" aria-hidden="true"><i></i><i></i><i></i></span>Scroll</a>
@@ -175,7 +175,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:rgba(255,255,255,.06
 .imp{padding:22px 20px;background:rgba(3,8,22,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);position:relative;overflow:hidden}
 .imp::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:linear-gradient(90deg,var(--blue),var(--hot));transform:scaleX(0);transform-origin:left;transition:transform 1.2s ease}
 .impact.on .imp::after{transform:scaleX(1)}
-.imp b{display:block;white-space:nowrap;font:700 clamp(26px,2.7vw,40px)/1.05 Sora,sans-serif;background:linear-gradient(180deg,#fff,var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent}
+.imp b{display:block;white-space:nowrap;padding-right:3px;font:700 clamp(24px,2.5vw,38px)/1.05 Sora,sans-serif;background:linear-gradient(180deg,#fff,var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent}
 .imp span{display:block;margin-top:8px;font-size:14px;color:var(--mute);line-height:1.4}
 .imp small{display:block;margin-top:6px;font-size:13px;color:var(--hot)}
 </style>
@@ -197,6 +197,14 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:rgba(255,255,255,.06
 .do svg{width:44px;height:44px;padding:10px;border-radius:12px;background:color-mix(in srgb,var(--blue) 18%,transparent);stroke:var(--hot);fill:none;stroke-width:1.8}
 .do b{display:block;font:600 17px Sora,sans-serif}
 .do span{color:var(--mute);font-size:15px}
+.ach{margin-top:30px;padding:20px 22px;border-radius:20px;border:1px solid var(--line);background:rgba(4,10,28,.55)}
+.ach>div{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.ach>div:first-of-type{border-top:0;padding-top:0}
+.ach svg{width:38px;height:38px;padding:8px;border-radius:10px;background:color-mix(in srgb,var(--blue) 18%,transparent);stroke:var(--hot);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ach p{margin:0}
+.about .txt .ach .kick{color:var(--hot);font-size:15px}
+.ach b{display:block;font:600 16px Sora,sans-serif}
+.ach span{color:var(--mute);font-size:14px}
 .tl{padding:10px 28px}
 .tl div{padding:22px 0 22px 28px;border-left:2px solid var(--line);position:relative}
 .tl div::before{content:"";position:absolute;left:-8px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--hot);box-shadow:0 0 12px var(--hot)}
@@ -217,6 +225,11 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:rgba(255,255,255,.06
         <div><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M7 9h6M7 12h10"/></svg><p style="margin:0"><b>LLMs & RAG</b><span>Transformers, LoRA/QLoRA, grounded retrieval</span></p></div>
         <div><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg><p style="margin:0"><b>AI for business</b><span>Scoping the problem, choosing the right model, measuring the impact</span></p></div>
       </div>
+      <div class="ach"><p class="kick" style="margin:0 0 12px">Achievements</p>
+        <div><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/></svg><p><b>Semifinalist, Amazon ML Summer School 2026</b><span>Top 3% of 134K+ applicants, shortlisted for Round III</span></p></div>
+        <div><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="2"/><path d="M9 7V5h6v2M4 12h16"/></svg><p><b>ICICI Lombard Case Competition</b><span>IIT Bombay</span></p></div>
+        <div><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L8 21l4-2 4 2-1-7.5"/></svg><p><b>SQL certifications</b><span>Advanced SQL, Gold Badge (HackerRank) · Data Querying & Manipulation (LeetCode)</span></p></div>
+      </div>
       <div class="now"><i></i>Currently deep in NLP: Transformers, fine-tuning, RAG and deployment</div>
     </div>
     <div class="glass tl">
@@ -226,7 +239,6 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:rgba(255,255,255,.06
       <div><h3>Head – Marketing Strategy & Growth, Team KNOx, IIT Roorkee</h3><small>Apr 2025 – Apr 2026</small><p>Led the marketing vertical across builds and national-level events; drove 3x growth in cash sponsorships over the previous tenure.</p></div>
       <div><h3>Machine Learning Intern, ClaimSorted (YC 24)</h3><small>Jun – Jul 2026</small><p>Audited an XGBoost fraud-risk model on 30K+ claims; lifted PR-AUC from 0.46 to 0.53 with 78% recall at a 9% review rate, plus SHAP explanations.</p></div>
       <div><h3>Data Analyst, Deloitte</h3><small>Dec 2025</small><p>Analysed 200K+ supply-chain records with SQL and Python; Tableau dashboards on supplier reliability, cost leakage and operational risk.</p></div>
-      <div><h3>Semifinalist, Amazon ML Summer School 2026</h3><small>Jun 2026</small><p>Shortlisted for Round III among 134K+ applicants, top 3% nationwide.</p></div>
     </div>
   </div>
 </section>
@@ -406,7 +418,7 @@ dialog::backdrop{background:rgba(0,1,6,.75);backdrop-filter:blur(4px)}
   <h4>Leadership</h4>
   <ul><li>Head – Marketing Strategy & Growth, Team KNOx, IIT Roorkee (Apr 2025 – Apr 2026): 3x growth in cash sponsorships</li><li>DAPC/CAPC Member, Chemistry Department, IIT Roorkee (Aug 2026 – Present): elected by 600+ students</li><li>Mess Council Member, representing 600+ hostel residents</li></ul>
   <h4>Achievements</h4>
-  <ul><li>Semifinalist, Amazon ML Summer School 2026: top 3% of 134K+ applicants</li><li>Certified in Advanced SQL (HackerRank Gold Badge) and Data Querying & Manipulation (LeetCode)</li></ul>
+  <ul><li>Semifinalist, Amazon ML Summer School 2026: top 3% of 134K+ applicants</li><li>Certified in Advanced SQL (HackerRank Gold Badge) and Data Querying & Manipulation (LeetCode)</li><li>Participant, ICICI Lombard Case Competition, IIT Bombay</li></ul>
   <div class="btns" style="justify-content:flex-start"><a class="btn" id="cvDl2" href="#" target="_blank" rel="noopener" hidden>Open full resume</a><a class="btn ghost" href="#contact" id="cvGo">Contact me</a></div>
 </div></dialog>
 <style>
@@ -447,7 +459,7 @@ dialog::backdrop{background:rgba(0,1,6,.75);backdrop-filter:blur(4px)}
   <h4>Stack</h4>
   <p style="color:var(--mute);margin:0">Python · SQL · PySpark · PyTorch · scikit-learn · XGBoost/LightGBM/CatBoost · Transformers · LoRA/QLoRA · RAG · SHAP · Streamlit · Tableau</p>
   <div class="btns">
-    <a class="btn" href="https://drive.google.com/file/d/1XqyFwmeq12AOyYxYIM56tHedoU0rm9SR/view?usp=sharing" target="_blank" rel="noopener">Open resume</a>
+    <a class="btn" href="https://drive.google.com/file/d/1Q-WtR8dItwm0E0aqhJE5-S4P2yi_ZfrQ/view?usp=sharing" target="_blank" rel="noopener">Open resume</a>
     <a class="btn ghost" href="https://www.linkedin.com/in/abhishek-8b9693392/" target="_blank" rel="noopener">LinkedIn</a>
     <button class="btn ghost" type="button" id="rqMail">Copy email</button>
   </div>
@@ -538,8 +550,8 @@ const BMS=
 const P=[
  {c:'DL',org:'HELIOS, Centre for Space Science and Technology',t:'Solar Wind Anomaly Detection',m:'84% of ICMEs found · PR-AUC 0.57',d:'Automated detection of unusual solar wind in 30 years of hourly NASA OMNI2 data, with every event explained physically and checked against geomagnetic storms.',
   pts:['Built 10 detectors: statistical baselines, Isolation Forest, LOF, robust Mahalanobis (MCD) and a Transformer autoencoder; fitted on 1996–2010, tuned on 2011–13, tested on 2014–25.','The Transformer latent distance was the best ICME recogniser (PR-AUC 0.57, ROC-AUC 0.93); robust Mahalanobis on 12 physics-based features was the best all-rounder.','The final catalogue of 1,960 intervals finds 84% of catalogued ICMEs, and every intense storm gets a detection a median 23 h before the Dst minimum.','Each interval is classed (CME, SIR/CIR, high-speed stream) and explained by exact per-feature contributions; 89% of independent expert-listed SIRs detected.','Ships with an interactive Streamlit app and a full PDF report.'],s:['Anomaly detection','Transformer AE','Time series','Streamlit'],l:[['GitHub','https://github.com/Abhishek-Analyst/solar-wind-anomaly-detection'],['Full report (PDF)','https://github.com/Abhishek-Analyst/solar-wind-anomaly-detection/blob/main/reports/Solar_Wind_Anomaly_Report.pdf']]},
- {c:'LLM',org:'Kuku · AI Generalist',t:'Find the Promos',m:'Shortlisted for interview',d:'An AI tool that reads microdrama screenplays and returns the moments worth cutting into promos.',
-  pts:['Built in a 48-hour build-and-submit assessment for Kuku TV/FM.','Picked the promo-finder problem over a legal assistant and others to stand out from a large field.','Reads a full screenplay, scores scenes for hook and tension, and outputs promo cut points.','Submission shortlisted for the interview round.'],s:['LLMs','NLP','Python','Prompt pipelines'],l:[['GitHub','https://github.com/Abhishek-Analyst/kukuTV']]},
+ {c:'LLM',org:'Kuku · AI Generalist',t:'Find the Promos',m:'8-stage LLM pipeline · ~$1 per show',d:'An AI tool that reads microdrama screenplays and returns the moments worth cutting into promos.',
+  pts:['Built an 8-stage LLM pipeline (Gemini and OpenAI APIs) that reads a full screenplay and returns 20–60 s promo cuts with timestamps.','Scores each cut on hook, cliffhanger and flow with a 3-vote LLM judge and a stranger check, then ranks them with weighted hard rules.','Cut LLM calls about 3x by re-checking only the finalists, at roughly $1 per show.'],s:['LLMs','Gemini API','Prompt engineering','LLM-as-Judge'],l:[['GitHub','https://github.com/Abhishek-Analyst/kukuTV']]},
  {c:'LLM',org:'RAAPID · AI Engineering',t:'Grounded Financial RAG',m:'Evidence-highlighted answers',d:'Question answering over financial documents where every answer is grounded in retrieved passages and the evidence is highlighted.',
   pts:['Chunk, embed and index financial filings for semantic retrieval.','Retrieve top passages per question and generate answers constrained to that context.','Highlight the exact supporting evidence so every claim can be checked.','Submitted as the RAAPID AI Engineering hiring assignment.'],s:['RAG','Embeddings','Vector search','LLMs'],l:[['GitHub','https://github.com/Abhishek-Analyst/grounded-financial-rag']]},
  {c:'LLM',org:'Zamp · AI Solutions',t:'VendorGate',m:'Live on Render',d:'An AI-assisted vendor onboarding app that takes a supplier from submission to approval in one guided flow.',
@@ -708,7 +720,7 @@ const S=[['Machine learning',[['Regression, trees, ensembles',92],['XGBoost / Li
 document.getElementById('skillsGrid').innerHTML=S.map(([h,rows])=>`<div class="glass sk"><h3>${h}</h3>${rows.map(([n,v])=>`<div class="bar"><p>${n}</p><div><i style="width:${v}%"></i></div></div>`).join('')}</div>`).join('');
 
 // ---- contact, CV, logo ----
-const CV_URL='https://drive.google.com/file/d/1XqyFwmeq12AOyYxYIM56tHedoU0rm9SR/view?usp=sharing';
+const CV_URL='https://drive.google.com/file/d/1Q-WtR8dItwm0E0aqhJE5-S4P2yi_ZfrQ/view?usp=sharing';
 const CT=[['Email','abhishekarya.iitr@gmail.com','mailto:abhishekarya.iitr@gmail.com','<path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/>'],
  ['IIT Roorkee email','abhishek1@cy.iitr.ac.in','mailto:abhishek1@cy.iitr.ac.in','<path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11.5V16c3 2 7 2 10 0v-4.5"/>'],
  ['Phone','+91 93895 84763','tel:+919389584763','<path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/>'],
@@ -730,6 +742,8 @@ document.querySelector('.logo').addEventListener('mouseenter',()=>{const w=docum
 // ---- impact strip ----
 {const IM=[['99.45%','sequence accuracy on distorted-image OCR','CRNN + CTC'],['0.53','PR-AUC on a 30K-claim fraud model, up from 0.46','ClaimSorted (YC 24)'],['Top 3%','of 134K+ applicants','Amazon ML Summer School'],['R² 0.908','multimodal property valuation','Satellite + CatBoost'],['2.5x','student enrolment growth','Elevate Child'],['3x','growth in cash sponsorships','Team KNOx']];
  const g=document.getElementById('impGrid');g.innerHTML=IM.map(([v,l,s])=>`<div class="imp"><b data-v="${esc(v)}">${esc(v)}</b><span>${esc(l)}</span><small>${esc(s)}</small></div>`).join('');
+ const fit=()=>g.querySelectorAll('b').forEach(b=>{b.style.fontSize='';const t=b.textContent;b.textContent=b.dataset.v;let f=parseFloat(getComputedStyle(b).fontSize);while(b.scrollWidth>b.clientWidth+1&&f>16){f-=1;b.style.fontSize=f+'px'}b.textContent=t});
+ fit();addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
  const sec=document.getElementById('impact');
  const run=()=>{sec.classList.add('on');if(still)return;g.querySelectorAll('b').forEach(b=>{const v=b.dataset.v,m=v.match(/^([^\d]*)(\d+(?:\.\d+)?)(.*)$/);if(!m||v.includes('→'))return;const tgt=parseFloat(m[2]),dec=(m[2].split('.')[1]||'').length,t0=performance.now();
   const st=now=>{const k=Math.min(1,(now-t0)/1400),e=1-Math.pow(1-k,3);b.textContent=m[1]+(tgt*e).toFixed(dec)+m[3];if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)})};
@@ -746,10 +760,10 @@ document.querySelector('.logo').addEventListener('mouseenter',()=>{const w=docum
  ['Leadership · Elevate Child','Head of Operations at Elevate Child, a US-based education NGO, Apr 2025–present: budgeting, fund tracking, donor and partner meetings; digitised 3+ operations; scaled student enrolment 2.5x.','#about'],
  ['Leadership · Team KNOx','Head – Marketing Strategy & Growth at Team KNOx, IIT Roorkee: led the marketing vertical, team operations and budgeting; drove 3x growth in cash sponsorships.','#about'],
  ['Leadership · DAPC/CAPC','Elected DAPC/CAPC member of the Chemistry Department at IIT Roorkee by 600+ students to raise academic and course-structure issues.','#about'],
- ['Achievement','Semifinalist at Amazon ML Summer School 2026, top 3% of 134K+ applicants. Certified in Advanced SQL (HackerRank gold badge) and data querying (LeetCode).','#about'],
+ ['Achievement','Semifinalist at Amazon ML Summer School 2026, top 3% of 134K+ applicants. Certified in Advanced SQL (HackerRank gold badge) and data querying (LeetCode). Participated in the ICICI Lombard Case Competition at IIT Bombay.','#about'],
  ['Project · Solar wind','Solar wind anomaly detection: 10 detectors, from statistics to a Transformer autoencoder, on 30 years of NASA OMNI2 data; the final catalogue finds 84% of ICMEs and flags every intense storm a median 23 h before its peak.','#work'],
  ['Project · BMS Genie','BMS Genie: a generative-AI and agentic concierge that reimagines BookMyShow, turning a one-line mood into a plan, AI seat picks and one-tap booking.','#work'],
- ['Project · Kuku','Find the Promos for Kuku: an LLM tool that reads microdrama screenplays and returns promo cut points; shortlisted for the interview round.','#work'],
+ ['Project · Kuku','Find the Promos for Kuku: an LLM tool that reads microdrama screenplays and returns 20–60 s promo cuts with timestamps, scored by a 3-vote LLM judge at about $1 per show.','#work'],
  ['Project · RAAPID','Grounded Financial RAG for RAAPID: chunking, embeddings and vector search over financial documents with grounded LLM answers and evidence highlighting.','#work'],
  ['Project · Zamp','VendorGate for Zamp: an AI-assisted vendor onboarding app with document checks and approval status, deployed live on Render.','#work'],
  ['Project · Netflix','Netflix Prize recommender: 100-factor matrix factorisation reached 0.8627 RMSE; an implicit ALS + popularity hybrid lifted MAP@10 2.8x.','#work'],
@@ -799,7 +813,7 @@ document.querySelector('.logo').addEventListener('mouseenter',()=>{const w=docum
   fraud:[['fraud','xgboost','imbalance','insurance','claim','shap','classif'],'At <b>ClaimSorted (YC 24)</b> he audited an XGBoost fraud-risk model on 30K+ claims (6% fraud) with time-split validation, tuned 4 class-weighted classifiers to lift PR-AUC from 0.46 to 0.53 with 78% recall at a 9% review rate, explained risk with SHAP, and built a CNN damage classifier with 0.84 Macro-F1.'],
   dl:[['vision','image','cnn','deep','computer','neural','pytorch'],'His deep learning and vision work:'+pl(['Solar Wind Anomaly Detection','Distorted Sequence Recognition','Deepfake Audio Detection','Satellite Property Valuation'])+'Plus a CNN damage classifier (0.84 Macro-F1) at ClaimSorted.'],
   lead:[['lead','team','knox','elevate','dapc','capc','marketing','operation','ngo','council','manag'],'Leadership roles:'+ul(['<b>Head of Operations, Elevate Child</b>: 2.5x growth in children served.','<b>Head – Marketing Strategy & Growth, Team KNOx</b> (Apr 2025 – Apr 2026): 3x growth in cash sponsorships.','<b>DAPC/CAPC Member, Chemistry Department</b> (Aug 2026 – present): elected by 600+ students.','<b>Mess Council Member</b>, representing 600+ hostel residents.'])],
-  ach:[['achiev','award','amazon','certif','rank','competition','hackerrank','leetcode','shortlist'],'Highlights:'+ul(['<b>Semifinalist, Amazon ML Summer School 2026</b>: top 3% of 134K+ applicants.','<b>Advanced SQL</b> (HackerRank Gold Badge) and Data Querying & Manipulation (LeetCode).','<b>Kuku AI Generalist</b> assessment: shortlisted for the interview round.'])],
+  ach:[['achiev','award','amazon','certif','rank','competition','icici','lombard','bombay','case','hackerrank','leetcode'],'Highlights:'+ul(['<b>Semifinalist, Amazon ML Summer School 2026</b>: top 3% of 134K+ applicants.','<b>Advanced SQL</b> (HackerRank Gold Badge) and Data Querying & Manipulation (LeetCode).','<b>ICICI Lombard Case Competition, IIT Bombay</b>: participant.'])],
   edu:[['iit','roorkee','education','degree','study','college','student','university','academic'],'He is a <b>final-year integrated BS-MS student at IIT Roorkee</b>, with a data science focus across projects, competitions and clubs.'],
   contact:[['contact','email','mail','phone','call','reach','linkedin','resume','cv','hire','number','interview'],'You can reach him here:'+ul(['<b>Email:</b> <a href="mailto:abhishekarya.iitr@gmail.com">abhishekarya.iitr@gmail.com</a>','<b>Phone:</b> <a href="tel:+919389584763">+91 93895 84763</a>','<a href="https://www.linkedin.com/in/abhishek-8b9693392/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Abhishek-Analyst" target="_blank" rel="noopener">GitHub</a>','<a href="'+CV_URL+'" target="_blank" rel="noopener">Open his resume</a>'])],
   roles:[['open','role','looking','available','position','who','about','yourself','summary','abhishek','why','fit'],'Abhishek is a final-year BS-MS student at IIT Roorkee who builds ML, deep learning and LLM systems end to end. He is <b>open to Data Scientist, ML Engineer and AI / LLM Engineer roles</b>. Top results: PR-AUC 0.46 → 0.53 at ClaimSorted, 99.45% OCR accuracy, and top 3% at Amazon ML Summer School.']};
